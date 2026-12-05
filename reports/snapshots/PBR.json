@@ -3,8 +3,8 @@
  "track": "value",
  "name": "Petroleo Brasileiro S.A. Petrob",
  "sector": "Energy",
- "price": 16.48,
- "market_cap": 106203152384,
+ "price": 16.49,
+ "market_cap": 106267598848,
  "net_debt": 299869011968,
  "eps_0y": 4.82,
  "eps_growth_0y": 0.7147,
@@ -27,7 +27,7 @@
  "pt_mean": 21.45769,
  "pt_low": 18.0,
  "pt_high": 27.0,
- "pt_upside": 0.30204429611650485,
+ "pt_upside": 0.3012546998180716,
  "pct_buy": 0.7142857142857143,
  "pct_sell": 0.0,
  "downgrades_90d": 0,
@@ -39,7 +39,7 @@
  ],
  "hist_rev_cagr_3y": -0.10514235108626313,
  "fcf_ttm": 20076984621.226505,
- "implied_fcf_growth": 0.05800268098765715,
+ "implied_fcf_growth": 0.05802366547295834,
  "signals": [
   "市场隐含增长(6%)高于分析师预期(-3%)：股价并不便宜",
   "股价下跌但明年EPS预期上修3%：基本面与价格背离，是最值得研究的情形"
