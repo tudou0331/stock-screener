@@ -3,8 +3,8 @@
  "track": "growth",
  "name": "ServiceNow, Inc.",
  "sector": "Technology",
- "price": 83.98,
- "market_cap": 87164272640,
+ "price": 79.95,
+ "market_cap": 82981462016,
  "net_debt": 3808000000,
  "eps_0y": 3.94788,
  "eps_growth_0y": 0.1248,
@@ -27,13 +27,13 @@
  "pt_mean": 152.60652,
  "pt_low": 72.0,
  "pt_high": 266.0,
- "pt_upside": 0.8171769468921171,
+ "pt_upside": 0.9087744840525327,
  "pct_buy": 0.8979591836734694,
  "pct_sell": 0.04081632653061224,
  "downgrades_90d": 0,
  "upgrades_90d": 0,
  "pt_cuts_90d": 9,
- "pt_raises_90d": 21,
+ "pt_raises_90d": 20,
  "recent_actions": [
   "2026-11-03 Argus Research: Buy→Buy PT 170.0→170.0",
   "2026-10-29 Macquarie: Neutral→Neutral PT 110.0→120.0",
@@ -46,8 +46,8 @@
  ],
  "hist_rev_cagr_3y": 0.22376517864742618,
  "fcf_ttm": 4750000000.0,
- "implied_fcf_growth": 0.05078664043426795,
+ "implied_fcf_growth": 0.044553656476853054,
  "signals": [
-  "市场隐含增长(5%)明显低于分析师预期(19%)：要么市场过度悲观，要么分析师还没下调"
+  "市场隐含增长(4%)明显低于分析师预期(19%)：要么市场过度悲观，要么分析师还没下调"
  ]
 }
