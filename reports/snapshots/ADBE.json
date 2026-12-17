@@ -3,8 +3,8 @@
  "track": "value",
  "name": "Adobe Inc.",
  "sector": "Technology",
- "price": 198.12,
- "market_cap": 77108305920,
+ "price": 201.28,
+ "market_cap": 78338179072,
  "net_debt": 596000256,
  "eps_0y": 28.02726,
  "eps_growth_0y": 0.143,
@@ -27,7 +27,7 @@
  "pt_mean": 232.00063,
  "pt_low": 140.0,
  "pt_high": 360.0,
- "pt_upside": 0.17101065011104377,
+ "pt_upside": 0.15262634141494424,
  "pct_buy": 0.20512820512820512,
  "pct_sell": 0.1794871794871795,
  "downgrades_90d": 3,
@@ -42,7 +42,7 @@
  ],
  "hist_rev_cagr_3y": 0.10522339932516123,
  "fcf_ttm": 10592000000.0,
- "implied_fcf_growth": -0.07953691703044391,
+ "implied_fcf_growth": -0.077308719129835,
  "signals": [
   "市场隐含增长(-8%)明显低于分析师预期(5%)：要么市场过度悲观，要么分析师还没下调"
  ]
