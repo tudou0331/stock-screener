@@ -3,8 +3,8 @@
  "track": "growth",
  "name": "ServiceNow, Inc.",
  "sector": "Technology",
- "price": 78.59,
- "market_cap": 81569890304,
+ "price": 78.08,
+ "market_cap": 81040564224,
  "net_debt": 3808000000,
  "eps_0y": 3.95211,
  "eps_growth_0y": 0.126,
@@ -27,26 +27,26 @@
  "pt_mean": 147.17174,
  "pt_low": 70.0,
  "pt_high": 266.0,
- "pt_upside": 0.872652245832803,
+ "pt_upside": 0.8848839651639344,
  "pct_buy": 0.9183673469387755,
  "pct_sell": 0.04081632653061224,
  "downgrades_90d": 0,
  "upgrades_90d": 0,
- "pt_cuts_90d": 9,
+ "pt_cuts_90d": 11,
  "pt_raises_90d": 19,
  "recent_actions": [
+  "2026-12-04 Keybanc: Underweight→Underweight PT 110.0→80.0",
+  "2026-11-24 UBS: Neutral→Neutral PT 140.0→100.0",
   "2026-11-03 Argus Research: Buy→Buy PT 170.0→170.0",
   "2026-10-29 Macquarie: Neutral→Neutral PT 110.0→120.0",
   "2026-10-29 RBC Capital: Outperform→Outperform PT 176.0→165.0",
   "2026-10-29 JP Morgan: Overweight→Overweight PT 150.0→160.0",
   "2026-10-29 Citigroup: Buy→Buy PT 170.0→157.0",
-  "2026-10-29 StoneX: Buy→Buy PT 165.0→150.0",
-  "2026-10-29 UBS: Neutral→Neutral PT 150.0→140.0",
-  "2026-10-29 TD Cowen: Buy→Buy PT 165.0→160.0"
+  "2026-10-29 StoneX: Buy→Buy PT 165.0→150.0"
  ],
  "hist_rev_cagr_3y": 0.22376517864742618,
  "fcf_ttm": 4750000000.0,
- "implied_fcf_growth": 0.042380651431299765,
+ "implied_fcf_growth": 0.04155628883343121,
  "signals": [
   "市场隐含增长(4%)明显低于分析师预期(19%)：要么市场过度悲观，要么分析师还没下调"
  ]
