@@ -3,8 +3,8 @@
  "track": "value",
  "name": "UiPath, Inc.",
  "sector": "Technology",
- "price": 8.99,
- "market_cap": 4714363904,
+ "price": 9.28,
+ "market_cap": 4866440192,
  "net_debt": -1117575048,
  "eps_0y": 0.78513,
  "eps_growth_0y": 0.090500005,
@@ -27,28 +27,21 @@
  "pt_mean": 12.37375,
  "pt_low": 9.0,
  "pt_high": 22.0,
- "pt_upside": 0.3763904338153503,
+ "pt_upside": 0.3333782327586208,
  "pct_buy": 0.15,
  "pct_sell": 0.1,
  "downgrades_90d": 1,
  "upgrades_90d": 0,
- "pt_cuts_90d": 9,
+ "pt_cuts_90d": 0,
  "pt_raises_90d": 0,
  "recent_actions": [
-  "2026-12-07 Barclays: Equal-Weight→Equal-Weight PT 17.0→13.0",
-  "2026-12-07 DA Davidson: Underperform→Underperform PT 10.0→9.0",
-  "2026-12-04 Wells Fargo: Equal-Weight→Equal-Weight PT 15.0→12.0",
-  "2026-12-04 UBS: Neutral→Neutral PT 14.0→13.0",
-  "2026-12-04 RBC Capital: Sector Perform→Sector Perform PT 15.0→11.0",
-  "2026-12-04 Truist Securities: Hold→Hold PT 14.0→10.0",
-  "2026-12-04 BMO Capital: Market Perform→Market Perform PT 15.0→12.0",
-  "2026-12-04 Morgan Stanley: Equal-Weight→Equal-Weight PT 15.0→13.0"
+  "2026-09-28 DA Davidson: Neutral→Underperform PT 0.0→10.0"
  ],
  "hist_rev_cagr_3y": 0.15014346616969476,
  "fcf_ttm": 362957000.0,
- "implied_fcf_growth": -0.03761984401780499,
+ "implied_fcf_growth": -0.03195244246533063,
  "signals": [
-  "市场隐含增长(-4%)明显低于分析师预期(7%)：要么市场过度悲观，要么分析师还没下调",
+  "市场隐含增长(-3%)明显低于分析师预期(7%)：要么市场过度悲观，要么分析师还没下调",
   "过去4季超预期率75%、平均超6%：分析师对这家公司历来偏保守"
  ]
 }
