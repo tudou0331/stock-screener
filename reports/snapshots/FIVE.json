@@ -32,12 +32,17 @@
  "pct_sell": 0.0,
  "downgrades_90d": 0,
  "upgrades_90d": 0,
- "pt_cuts_90d": 1,
- "pt_raises_90d": 2,
+ "pt_cuts_90d": 2,
+ "pt_raises_90d": 10,
  "recent_actions": [
-  "2026-11-11 Bernstein: Outperform→Outperform PT 272.0→279.0",
-  "2026-11-05 Truist Securities: Buy→Buy PT 297.0→302.0",
-  "2026-09-29 Evercore ISI Group: In-Line→In-Line PT 260.0→250.0"
+  "2026-12-03 Freedom Broker: Buy→Buy PT 346.0→360.0",
+  "2026-12-03 Deutsche Bank: Buy→Buy PT 354.0→368.0",
+  "2026-12-03 Craig-Hallum: Buy→Buy PT 325.0→355.0",
+  "2026-12-03 Truist Securities: Buy→Buy PT 302.0→284.0",
+  "2026-12-03 JP Morgan: Overweight→Overweight PT 370.0→379.0",
+  "2026-12-03 Evercore ISI Group: In-Line→In-Line PT 235.0→250.0",
+  "2026-12-03 Mizuho: Outperform→Outperform PT 300.0→305.0",
+  "2026-12-03 Bernstein: Outperform→Outperform PT 279.0→292.0"
  ],
  "hist_rev_cagr_3y": 0.15696027166848303,
  "fcf_ttm": 599250000.0,

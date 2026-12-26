@@ -32,10 +32,17 @@
  "pct_sell": 0.1,
  "downgrades_90d": 1,
  "upgrades_90d": 0,
- "pt_cuts_90d": 0,
+ "pt_cuts_90d": 8,
  "pt_raises_90d": 0,
  "recent_actions": [
-  "2026-09-28 DA Davidson: Neutral→Underperform PT 0.0→10.0"
+  "2026-12-07 Barclays: Equal-Weight→Equal-Weight PT 17.0→13.0",
+  "2026-12-07 DA Davidson: Underperform→Underperform PT 10.0→9.0",
+  "2026-12-04 Wells Fargo: Equal-Weight→Equal-Weight PT 15.0→12.0",
+  "2026-12-04 UBS: Neutral→Neutral PT 14.0→13.0",
+  "2026-12-04 RBC Capital: Sector Perform→Sector Perform PT 15.0→11.0",
+  "2026-12-04 Truist Securities: Hold→Hold PT 14.0→10.0",
+  "2026-12-04 BMO Capital: Market Perform→Market Perform PT 15.0→12.0",
+  "2026-12-04 Morgan Stanley: Equal-Weight→Equal-Weight PT 15.0→13.0"
  ],
  "hist_rev_cagr_3y": 0.15014346616969476,
  "fcf_ttm": 362957000.0,
