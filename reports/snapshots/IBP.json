@@ -3,8 +3,8 @@
  "track": "value",
  "name": "Installed Building Products, In",
  "sector": "Consumer Cyclical",
- "price": 199.36,
- "market_cap": 5585074688,
+ "price": 199.99,
+ "market_cap": 5602724352,
  "net_debt": 772900000,
  "eps_0y": 10.0329,
  "eps_growth_0y": -0.123,
@@ -27,7 +27,7 @@
  "pt_mean": 241.26666,
  "pt_low": 215.0,
  "pt_high": 280.0,
- "pt_upside": 0.21020595906902084,
+ "pt_upside": 0.2063936196809839,
  "pct_buy": 0.23529411764705882,
  "pct_sell": 0.0,
  "downgrades_90d": 1,
@@ -46,7 +46,7 @@
  ],
  "hist_rev_cagr_3y": 0.03625083976746346,
  "fcf_ttm": 245200000.0,
- "implied_fcf_growth": 0.09082008247136575,
+ "implied_fcf_growth": 0.09118618639065568,
  "signals": [
   "明年EPS预期90天下修-8%：分析师在跟随恶化，下修通常有惯性"
  ]
