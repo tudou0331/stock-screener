@@ -3,8 +3,8 @@
  "track": "value",
  "name": "UiPath, Inc.",
  "sector": "Technology",
- "price": 9.14,
- "market_cap": 4793024512,
+ "price": 9.05,
+ "market_cap": 4745828352,
  "net_debt": -1117575048,
  "eps_0y": 0.78513,
  "eps_growth_0y": 0.090500005,
@@ -27,7 +27,7 @@
  "pt_mean": 12.37375,
  "pt_low": 9.0,
  "pt_high": 22.0,
- "pt_upside": 0.3538019693654266,
+ "pt_upside": 0.3672651933701656,
  "pct_buy": 0.15,
  "pct_sell": 0.1,
  "downgrades_90d": 0,
@@ -37,9 +37,9 @@
  "recent_actions": [],
  "hist_rev_cagr_3y": 0.15014346616969476,
  "fcf_ttm": 362957000.0,
- "implied_fcf_growth": -0.03465645906085907,
+ "implied_fcf_growth": -0.036426063827445565,
  "signals": [
-  "市场隐含增长(-3%)明显低于分析师预期(7%)：要么市场过度悲观，要么分析师还没下调",
+  "市场隐含增长(-4%)明显低于分析师预期(7%)：要么市场过度悲观，要么分析师还没下调",
   "过去4季超预期率75%、平均超6%：分析师对这家公司历来偏保守"
  ]
 }
