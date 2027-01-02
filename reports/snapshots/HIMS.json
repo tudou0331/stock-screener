@@ -32,9 +32,11 @@
  "pct_sell": 0.0,
  "downgrades_90d": 0,
  "upgrades_90d": 0,
- "pt_cuts_90d": 3,
+ "pt_cuts_90d": 5,
  "pt_raises_90d": 1,
  "recent_actions": [
+  "2026-11-30 Truist Securities: Hold→Hold PT 32.0→18.0",
+  "2026-11-20 B of A Securities: Neutral→Neutral PT 26.0→21.0",
   "2026-11-10 Jefferies: Hold→Hold PT 31.0→24.0",
   "2026-11-10 Morgan Stanley: Equal-Weight→Equal-Weight PT 28.0→25.0",
   "2026-11-10 Evercore ISI Group: In-Line→In-Line PT 24.0→27.0",
